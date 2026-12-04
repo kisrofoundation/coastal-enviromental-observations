@@ -83,5 +83,5 @@ Title: Preliminary Coastal Tidal Observations: A Long-Term Personal Study and Re
 
 # Author: Dineshkumar Lalgi
 Affiliation: Independent Researcher, Kisro Foundation
-
-"View / Download Research Paper (PDF)" (coastal-environmental-observations.pdf)
+ 
+[View / Download Research Paper (PDF)](coastal-environmental-observations.pdf)(coastal-environmental-observations.pdf)
