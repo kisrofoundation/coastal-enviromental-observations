@@ -77,9 +77,9 @@ Coastal Environment, Ghoghla, Diu, Coastal Observation, Marine Environment, Envi
 ---
 
 Independent research undertaken in the spirit of scientific enquiry and open knowledge.
-# Research Paper – PDF
+Research Paper – PDF
 
-# Title: Preliminary Coastal Tidal Observations: A Long-Term Personal Study and Research Questions for the A-Wave Rotational Hypothesis
+Title: Preliminary Coastal Tidal Observations: A Long-Term Personal Study and Research Questions for the A-Wave Rotational Hypothesis
 
 # Author: Dineshkumar Lalgi
 Affiliation: Independent Researcher, Kisro Foundation
