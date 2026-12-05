@@ -1,1 +1,115 @@
+# Photographic Documentation
 
+Coastal Environmental Observations – Ghoghla, Diu, India
+
+Researcher: Dineshkumar Lalgi
+Organisation: Kisro Foundation
+Study Location: Ghoghla Beach, Diu, India
+
+## 1. Purpose
+
+This directory is intended to maintain photographic records supporting the coastal environmental observation project at Ghoghla Beach, Diu, India.
+
+Photographs will serve as supplementary visual evidence of observed coastal conditions and environmental features over time.
+
+## 2. Scope of Photographic Records
+
+Photographic documentation may include:
+
+- General beach and coastal landscapes.
+- Visible shoreline conditions.
+- Sea surface and wave conditions.
+- Wet and dry sand distribution.
+- Visible coastal erosion or deposition indicators.
+- Coastal vegetation and wildlife, where observable.
+- Marine debris and other visible environmental concerns.
+- Human activities affecting the coastal environment.
+
+## 3. Recommended File Naming Convention
+
+Use a consistent filename structure:
+
+"YYYY-MM-DD_Ghoghla_ObservationID_Description.jpg"
+
+Example:
+
+"2026-12-05_Ghoghla_OBS-001_Shoreline.jpg"
+
+The example is a naming illustration, not a claim that a photograph has been collected.
+
+## 4. Photographic Metadata
+
+Where available, each photograph should be accompanied by:
+
+- Photograph filename.
+- Date and local time (IST).
+- Observation ID.
+- Location or identifiable viewpoint.
+- Direction of photography, if known.
+- Brief factual description.
+- Photographer or source.
+- Relevant limitations.
+
+## 5. Documentation Principles
+
+Photographs should:
+
+1. Represent the observed environment as accurately as possible.
+2. Retain their original capture date and time metadata where available.
+3. Avoid misleading edits, filters or alterations.
+4. Be associated with the relevant field observation record.
+5. Clearly distinguish original photographs from externally sourced images.
+
+Any edited image used for presentation must be identified as edited.
+
+## 6. Data Integrity and Verification
+
+Photographs are supporting documentation, not independent proof of every environmental process.
+
+Interpretations concerning erosion, deposition, pollution or coastal change should be supported by repeated observations, appropriate measurements or reliable external datasets wherever possible.
+
+Missing metadata and uncertainties should be disclosed rather than assumed.
+
+## 7. Privacy and Ethical Considerations
+
+Avoid unnecessarily publishing identifiable images of individuals, particularly children.
+
+Respect applicable privacy requirements and local restrictions when photographing public and coastal areas.
+
+## 8. Directory Structure
+
+Photographic records may be organised as follows:
+
+photographic-documentation/
+│
+├── README.md
+│
+├── 2026/
+│   ├── December/
+│   └── Other-Months/
+│
+└── supplementary-images/
+
+Directories may be added as the photographic collection develops.
+
+## 9. Current Documentation Status
+
+This directory has been established for future photographic records.
+
+Photographs will be added progressively as field documentation becomes available. The absence of photographs at any stage does not imply that observations have been completed.
+
+## 10. Related Repository Documents
+
+- "FIELD-OBSERVATION-LOG.md"
+- "OBSERVATION-DATA.md"
+- "OBSERVATION-TEMPLATE.md"
+- "RESEARCH-METHODOLOGY.md"
+- "DATA-QUALITY-PROTOCOL.md"
+- "DATA-AVAILABILITY.md"
+- "REFERENCES.md"
+
+---
+
+Research Project: Coastal Environmental Observations – Ghoghla, Diu, India
+Maintained by: Kisro Foundation
+Researcher: Dineshkumar Lalgi
