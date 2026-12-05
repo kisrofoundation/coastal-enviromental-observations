@@ -1,4 +1,17 @@
 # Coastal Environmental Observations at Ghoghla, Diu, India
+---
+
+## Research Support – Kisro Foundation
+
+Support the scientific research and educational activities of Kisro Foundation.
+
+## Research Funding and Support
+
+"Support Kisro Foundation" (https://kisrofoundation.github.io/research-support-/)
+
+Your voluntary support helps promote independent scientific research, environmental observations, research documentation, and educational initiatives.
+
+All contributions are voluntary and intended to support the Foundation's research and educational activities.
 
 An Independent Research Initiative by Kisro Foundation
 
