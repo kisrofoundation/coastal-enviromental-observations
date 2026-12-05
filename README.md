@@ -1,6 +1,7 @@
 # Coastal Environmental Observations at Ghoghla, Diu, India
 ---
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24839306.svg)](https://doi.org/10.5281/zenodo.24839306)
 ## Research Support – Kisro Foundation
 
 Support the scientific research and educational activities of Kisro Foundation.
