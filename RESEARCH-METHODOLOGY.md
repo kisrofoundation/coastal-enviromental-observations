@@ -43,7 +43,7 @@ Visual estimates will be clearly distinguished from instrument-based measurement
 
 Observation records should be checked for consistency, completeness and potential recording errors, following established sea-level observation quality-control principles (UNESCO/IOC, 2020).
 
-#$ 7. Research Limitations
+## 7. Research Limitations
 
 The initial phase does not include calibrated scientific instruments. Therefore, the study will primarily provide qualitative observations rather than precise quantitative measurements.
 
@@ -66,9 +66,8 @@ This project is an independent observational research initiative. Its findings a
 3. Smith, K., Terrano, J. F., Pitchford, J. L., & Archer, M. (2021). Coastal wetland shoreline change monitoring. Remote Sensing, 13(15), 3030.
 
 4. Benveniste, J., Cazenave, A., Vignudelli, S., et al. (2019). Requirements for a Coastal Hazards Observing System. Frontiers in Marine Science, 6, 348.
-
 11. Research Attribution
 
-Dineshkumar Lalgi
+## Dineshkumar Lalgi
 Independent Researcher
 Kisro Foundation
