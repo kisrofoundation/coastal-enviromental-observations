@@ -1,4 +1,4 @@
-RESEARCH METHODOLOGY
+# RESEARCH METHODOLOGY
 
 Coastal Environmental Observations – Ghoghla, Diu, India
 
@@ -6,7 +6,7 @@ Researcher: Dineshkumar Lalgi
 Organisation: Kisro Foundation
 Research Category: Coastal and Marine Environmental Studies
 
-1. Research Objective
+## 1. Research Objective
 
 The primary objective is to document observable coastal environmental conditions at Ghoghla Beach, Diu, and develop a systematic record of changes in shoreline appearance, wave activity, visible tidal behaviour and local weather conditions.
 
