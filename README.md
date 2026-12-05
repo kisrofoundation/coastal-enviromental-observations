@@ -28,7 +28,7 @@ The research will distinguish between established scientific explanations, direc
 
 ## Study Location
 
-# Ghoghla, Diu, India
+## Ghoghla, Diu, India
 
 The research focuses on the coastal environment of Ghoghla, with Diu serving as the principal regional study area.
 
@@ -58,11 +58,11 @@ My objective is to explore natural phenomena through independent observation, sc
 
 I believe that scientific progress benefits from open discussion, critical examination, and the responsible evaluation of new ideas.
 
-# Scientific Disclaimer
+## Scientific Disclaimer
 
 This research initiative does not present unverified hypotheses as established scientific facts. Interpretations and proposed explanations will require appropriate evidence, testing, and independent scientific evaluation.
 
-# Keywords
+## Keywords
 
 Coastal Environment, Ghoghla, Diu, Coastal Observation, Marine Environment, Environmental Research, Natural Processes, Independent Research.
 
@@ -70,9 +70,9 @@ Coastal Environment, Ghoghla, Diu, Coastal Observation, Marine Environment, Envi
 
 ## Organisation: Kisro Foundation
 
-# Research Location: Ghoghla, Diu, India
+## Research Location: Ghoghla, Diu, India
 
-# Researcher: Dineshkumar Lalgi
+## Researcher: Dineshkumar Lalgi
 
 ---
 
@@ -81,13 +81,13 @@ Research Paper – PDF
 
 Title: Preliminary Coastal Tidal Observations: A Long-Term Personal Study and Research Questions for the A-Wave Rotational Hypothesis
 
-# Author: Dineshkumar Lalgi
+## Author: Dineshkumar Lalgi
 Affiliation: Independent Researcher, Kisro Foundation
  
 [View / Download Research Paper (PDF)](coastal-environmental-observations.pdf)(coastal-environmental-observations.pdf)
 Official Publication
 
-# Published on Zenodo
+## Published on Zenodo
 
 ""DOI" (https://zenodo.org/badge/DOI/10.5281/zenodo.24839306.svg)" (https://doi.org/10.5281/zenodo.24839306)
 
