@@ -94,3 +94,38 @@ Official Publication
 Permanent DOI: https://doi.org/10.5281/zenodo.24839306
 
 "View Published Research on Zenodo" (https://zenodo.org/records/24839306)
+
+## Repository Documentation
+
+This repository contains the research framework, field observation procedures, data management protocols and supporting documentation for the Coastal Environmental Observations project at Ghoghla Beach, Diu, India.
+
+## Research and Field Documentation
+
+- "Field Observation Log" (FIELD-OBSERVATION-LOG.md)
+- "Observation Data" (OBSERVATION-DATA.md)
+- "Observation Template" (OBSERVATION-TEMPLATE.md)
+- "Research Methodology" (RESEARCH-METHODOLOGY.md)
+- "30-Day Observation Plan" (30-DAY-OBSERVATION-PLAN.md)
+
+## Data Management and Quality
+
+- "Data Dictionary" (DATA-DICTIONARY.md)
+- "Data Quality Protocol" (DATA-QUALITY-PROTOCOL.md)
+- "Data Availability Statement" (DATA-AVAILABILITY.md)
+
+## Research Standards and Contributions
+
+- "References" (REFERENCES.md)
+- "Contribution Guidelines" (CONTRIBUTING.md)
+- "Citation Information" (CITATION.cff)
+- "Photographic Documentation Guidelines" (photographic-documentation/README.md)
+
+## Photographic Records
+
+Photographic records will be added progressively as field documentation becomes available.
+
+## Research Integrity
+
+The project distinguishes direct field observations from interpretations and hypotheses. Numerical measurements will only be reported when supported by appropriate instruments or reliable, identifiable datasets.
+
+All documentation will be updated as the research project develops.
