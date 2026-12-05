@@ -10,7 +10,7 @@ Research Category: Coastal and Marine Environmental Studies
 
 The primary objective is to document observable coastal environmental conditions at Ghoghla Beach, Diu, and develop a systematic record of changes in shoreline appearance, wave activity, visible tidal behaviour and local weather conditions.
 
-#$ 2. Study Area
+## 2. Study Area
 
 The research focuses on the coastal region of Ghoghla, Diu, India. Observations will be conducted at identifiable coastal locations to support consistency in photographic and descriptive records.
 
